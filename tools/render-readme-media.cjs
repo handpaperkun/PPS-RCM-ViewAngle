@@ -33,7 +33,6 @@ async function run() {
       input.dispatchEvent(new Event('input', { bubbles: true }));
     }, [id, value]);
     await paint();
-    await page.screenshot({ path: path.join(media, 'viewer.png'), fullPage: true });
 
     // Export the same interactive scene without the surrounding controls.
     await page.setViewportSize({ width: 840, height: 510 });
