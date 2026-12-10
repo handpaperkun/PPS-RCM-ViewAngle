@@ -1,4 +1,4 @@
-<img width="2162" height="978" alt="image" src="https://github.com/user-attachments/assets/fef4c0dc-b1bf-4ed5-a1f6-fe99e2ee5bfc" /># PPS RCM ViewAngle
+# PPS RCM ViewAngle
 
 一台用来观察同一测点在不同方向上表现的 **RCM（远程运动中心）视角分析仪**。极角舵机驱动两组相连的平行四边形，方位转台带动整组机构旋转。按名义几何，两个角度变化时，镜头中心线都穿过同一个测点。当前装配版本为 **V3.17**。
 感谢GPT6 Astra的帮助，由我和Astra共同完成构建。
