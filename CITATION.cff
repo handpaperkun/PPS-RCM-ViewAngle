@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "引用或改编此项目时，请注明原作者 handpaperkun，并附项目及对应版本的链接。"
+title: "PPS RCM ViewAngle"
+version: "3.17"
+authors:
+  - name: "handpaperkun"
+    website: "https://github.com/handpaperkun"
+repository-code: "https://github.com/handpaperkun/PPS-RCM-ViewAngle"
+license-url: "https://github.com/handpaperkun/PPS-RCM-ViewAngle/blob/main/LICENSE"
